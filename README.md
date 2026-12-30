@@ -14,7 +14,7 @@
 magpie plugin add github:starandstill/magpie-doubao-z
 ```
 
-想锁定版本可以加 tag，例如 `github:starandstill/magpie-doubao-z#v0.1.1`。
+想锁定版本可以加 tag，例如 `github:starandstill/magpie-doubao-z#v0.1.2`。
 
 本地开发时在仓库目录执行：
 
@@ -87,6 +87,7 @@ Linux 只提供「粘贴 Cookie」；浏览器登录和读取桌面客户端只�
 - **工具调用是提示词模拟**：上游 `/chat/completion` 不提供原生 `tools / function calling`，复杂工具调用可能不如原生 API 稳定。
 - **采样参数会被忽略**：`temperature`、`top_p`、`stop` 等参数上游没有对应字段。
 - **上下文限制**：标称 300K 但实际建议按约 220K–230K 使用，详见上方「上下文与压缩提醒」。
+- **缓存命中**：豆包上游不报缓存字段，插件在复用会话时按未重发部分估算 `cached_tokens`；首轮或新会话为 0，多轮复用后才有命中。
 - **额度与签到**：额度接口只读展示；代签在网页侧不可用且可能消耗当天额度，因此插件不代签。
 - **本机读取**：读取运行中的 Windows 客户端 Cookies 需要管理员权限做 VSS 快照；不授权时请退出客户端或粘贴 Cookie。
 - **凭据保管**：Windows 使用 DPAPI，其他平台使用本地 key + AES-256-GCM；同一用户下的恶意程序仍可能读取本机凭据。

@@ -1,6 +1,6 @@
 {
   "name": "magpie-doubao-z",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "magpie-doubao-z：把豆包（Doubao）订阅接入 magpie 的插件，走桌面端 AOP/Samantha 协议（/chat/completion），而非网页额度订阅",
   "type": "module",
   "main": "./index.mjs",
