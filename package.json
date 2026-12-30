@@ -1,0 +1,51 @@
+{
+  "name": "magpie-doubao-z",
+  "version": "0.1.1",
+  "description": "magpie-doubao-z：把豆包（Doubao）订阅接入 magpie 的插件，走桌面端 AOP/Samantha 协议（/chat/completion），而非网页额度订阅",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "doubao",
+    "doubao-aop",
+    "doubao-z",
+    "magpie-doubao-z",
+    "samantha"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "magpie": {
+    "name": "豆包",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyYjZjZjYiLz48cGF0aCBkPSJNMTggMjRoMjBhOCA4IDAgMCAxIDggOHY4SDI2YTggOCAwIDAgMS04LTh6IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuOTIiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjMyIiByPSIzIiBmaWxsPSIjMmI2Y2Y2Ii8+PGNpcmNsZSBjeD0iNDAiIGN5PSIzMiIgcj0iMyIgZmlsbD0iIzJiNmNmNiIvPjxwYXRoIGQ9Ik0xNCA0NGgzNiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+    "maxConcurrency": 1,
+    "summary": {
+      "en": "Doubao subscription as magpie models through the desktop app protocol (/chat/completion, Samantha/AOP), not the web quota subscription. Paste a cookie or read the signed-in Doubao desktop client; live model catalog and quota. Reminder: the nominal window is 300K, but the 300k_230 profile compacts at about 230K input; set your client's auto-compaction budget to about 220K–230K as you prefer.",
+      "zh": "把豆包订阅接入 magpie 的模型：走豆包桌面端协议（/chat/completion，Samantha/AOP），不是网页额度订阅。可粘贴 Cookie 或读取本机已登录的豆包客户端，模型菜单按账号实时获取，并汇报额度。 提醒：标称上下文 300K，但 300k_230 档约 230K 输入会压缩，建议客户端把自动压缩阈值设在约 220K–230K，由用户自行决定。"
+    }
+  },
+  "author": "starandstill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/starandstill/magpie-doubao-z.git"
+  },
+  "homepage": "https://github.com/starandstill/magpie-doubao-z#readme",
+  "bugs": {
+    "url": "https://github.com/starandstill/magpie-doubao-z/issues"
+  }
+}

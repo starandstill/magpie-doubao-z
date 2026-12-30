@@ -1,0 +1,28 @@
+# dependencies / tooling
+node_modules/
+.pnpm-store/
+bun.lockb
+package-lock.json
+yarn.lock
+
+# logs and local test output
+*.log
+*.tmp
+*.out
+test-output/
+stream_test.txt
+tool_resp.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# secrets / local env
+.env
+.env.*
+*.pem
+*.key
+cookie*.txt
+cookies*.bin
